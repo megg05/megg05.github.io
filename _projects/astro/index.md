@@ -4,7 +4,7 @@ title: "Low-thrust trajectory optimization"
 order: 2
 description:  A study of several trajectory optimization methods for a low-thrust Earth-Mars transfer.
 skills: 
-- programming
+- Python
 main-image: /psyche_image.jpg
 ---
 

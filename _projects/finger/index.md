@@ -4,7 +4,7 @@ title: Actuators for robotic hand
 order: 6
 description:  Miniaturization of low-impedance actuators for a humanoid robotic hand. [urop @ Improbable AI, CSAIL]
 skills: 
-- CAD
+- Onshape
 - prototyping
 - electrical design
 main-image: /finger.png

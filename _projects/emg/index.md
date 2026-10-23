@@ -4,9 +4,8 @@ title: EMG-based prosthetic control
 order: 7
 description:  Enhancing feedback for upper extremity prostheses via EMG signal interpretation. [urop @ Biomechatronics, Media Lab]
 skills: 
-- programming
+- MATLAB
 - ML
-- hardware testing
 main-image: /psyonic.png
 ---
 

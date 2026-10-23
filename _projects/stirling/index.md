@@ -4,7 +4,7 @@ title: "Stirling engine"
 order: 5
 description:  A stirling engine.
 skills: 
-- CAD
+- Solidworks
 - manufacturing
 main-image: /stirlingengine.JPG
 ---

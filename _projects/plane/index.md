@@ -4,7 +4,7 @@ title: "[in progress] Agile flight for VTOL"
 order: 3
 description:  Hardware stack and agile flight control for an autonomous hybrid aerial vehicle. [urop @ Aerospace Controls Lab]
 skills: 
-- CAD
+- Onshape
 - prototyping
 - electrical design
 main-image: /planewiring.jpg

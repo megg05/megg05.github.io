@@ -4,7 +4,7 @@ title: "[in progress] Variable actuators for satellite ACS"
 order: 1
 description:  Deployable robotic actuators for high-precision attitude control of small satellites. [urop @ Robotic Exploration Lab]
 skills: 
-- programming
+- Python
 - prototyping
 - hardware testing
 main-image: 

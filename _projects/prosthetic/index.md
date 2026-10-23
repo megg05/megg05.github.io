@@ -4,7 +4,7 @@ title: Enhanced ankle-foot prosthetic
 order: 8
 description:  Improved design of an individual's commercial ankle-foot prosthetic for bilateral ankle paralysis.
 skills: 
-- CAD
+- Fusion 360
 - prototyping
 - FEA
 main-image: /ATheader.png

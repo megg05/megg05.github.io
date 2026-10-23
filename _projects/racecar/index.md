@@ -4,7 +4,7 @@ title: FSAE racecar aerostructures
 order: 9
 description: Design, validation, and manufacturing of sidepods for an MIT Motorsports racecar (MY24).
 skills: 
-- CAD
+- Siemens NX
 - CFD
 - manufacturing
 main-image: /sidepods.png
