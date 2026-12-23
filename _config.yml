@@ -19,12 +19,12 @@ description: >- # dont remove this line. this will ignore all new lines until th
   
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/avatar.jpg
+profile_image: /assets/images/profile-image/headshot_mt.jpeg
 
 
-# TODO: Link your resume
-# You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/141cVvwb31_tM1_gzHrDCTdeGEGtf3LNf/view?usp=sharing
+# Resume page and the PDF it displays
+resume-url: /resume/
+resume_pdf: "/assets/resume/Megan Tseng resume f26 all.pdf"
 
 
 # Set up external links - this will show up as small icons next to your name.
@@ -70,19 +70,13 @@ formspree-key:   https://formspree.io/f/{8-digit key}
 
 
 # Active theme (Updatethis to switch themes). Make sure to keep the indentation the samne.
-colors: # this is the basic theme
-  # text: "#1a1c20"
-  # border: "#ddd"
-  # link: "#4a76ee"
-  # highlight: "#0c0cf2"
-  # background: "#ffffff"
-  # light_background: "#f3f5fb"
-  text: "#e6e8ee"
-  border: "#2a2e3a"
-  link: "#7aa2ff"
-  highlight: "#4d5dff"
-  background: "#0f1116"
-  light_background: "#171a22"
+colors:
+  text: "#32221f"
+  border: "#ead3ca"
+  link: "#a03932"
+  highlight: "#78243d"
+  background: "#fffaf6"
+  light_background: "#fcece3"
 
 # A few examples. 
 basic theme:

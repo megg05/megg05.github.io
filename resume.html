@@ -1,0 +1,15 @@
+---
+layout: wrapper
+permalink: /resume/
+---
+
+{% assign pdf_url = site.resume_pdf | relative_url | replace: ' ', '%20' | escape %}
+<main class="resume-page">
+    <div class="resume-header">
+        <h1>Resume</h1>
+        <a href="{{ pdf_url }}" target="_blank" rel="noopener">Open PDF</a>
+    </div>
+    <object class="resume-viewer" data="{{ pdf_url }}" type="application/pdf" aria-label="{{ site.name }}’s resume">
+        <p>Use the Open PDF link to view the resume.</p>
+    </object>
+</main>
